@@ -50,7 +50,7 @@ Building applied AI agents for real-world coordination problems in sports, media
       <img src="assets/artie.png" width="80">
     </td>
     <td valign="top">
-      <strong>Artie</strong> &nbsp;·&nbsp; <a href="https://artie-production-1b13.up.railway.app">↗ Live App</a> &nbsp;·&nbsp; <a href="https://github.com/R10ForTheWin/artie">Code</a><br><br>
+      <strong>Artie</strong> &nbsp;·&nbsp; <a href="https://artie-r10.up.railway.app">↗ Live App</a> &nbsp;·&nbsp; <a href="https://github.com/R10ForTheWin/artie">Code</a><br><br>
       AI coordination platform for a 10-person prone paddle crew training for the 32-mile Catalina Classic. Tracks training mileage, race schedules, team records, and live ocean conditions.
     </td>
   </tr>
