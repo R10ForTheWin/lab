@@ -17,6 +17,16 @@ Building applied AI agents for real-world coordination problems in sports, media
   <tr><td colspan="2"><br></td></tr>
   <tr>
     <td width="100" align="center" valign="top">
+      <img src="assets/callie.png" width="80">
+    </td>
+    <td valign="top">
+      <strong>Callie</strong> &nbsp;·&nbsp; <a href="https://github.com/R10ForTheWin/callie-concierge">Code</a><br><br>
+      Calendar concierge. Paste a meeting request and Callie finds 3–4 times that fit a set of scheduling rules (drive time, which days work for coffee or drinks, travel days, at least 5 working days out), checks them against Apple Calendar, drafts the reply, and reminds you when someone hasn't answered. Claude reads the email and writes the reply; the scheduling decisions come from plain code with 30 built-in checks, so they're the same every time.
+    </td>
+  </tr>
+  <tr><td colspan="2"><br></td></tr>
+  <tr>
+    <td width="100" align="center" valign="top">
       <img src="assets/ucla-parking.png" width="80">
     </td>
     <td valign="top">
@@ -60,7 +70,7 @@ Building applied AI agents for real-world coordination problems in sports, media
       <img src="assets/tournament-translator.png" width="80">
     </td>
     <td valign="top">
-      <strong>Tournament Translator</strong><br><br>
+      <strong>Tournament Translator</strong> &nbsp;·&nbsp; <a href="https://github.com/R10ForTheWin/tournament-translator">Code</a><br><br>
       Water polo tournament scheduling tool that decodes complex multi-game formats — bracket progression, overlapping matches, and pool play — into a clean, easy-to-follow schedule.
     </td>
   </tr>
@@ -70,8 +80,8 @@ Building applied AI agents for real-world coordination problems in sports, media
       <img src="assets/reggie.png" width="80">
     </td>
     <td valign="top">
-      <strong>Reggie</strong><br><br>
-      Lightweight training management system for swim teams. Handles practice scheduling, attendance tracking, and workout organization with a mobile-first interface.
+      <strong>Reggie</strong> &nbsp;·&nbsp; <a href="https://github.com/R10ForTheWin/reggie">Code</a><br><br>
+      Registers swimmers for masters practices in one tap (Playwright browser automation behind a mobile web app) and tracks their yardage.
     </td>
   </tr>
   <tr><td colspan="2"><br></td></tr>
