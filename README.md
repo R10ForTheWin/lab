@@ -7,6 +7,16 @@ Building applied AI agents for real-world coordination problems in sports, media
 <table>
   <tr>
     <td width="100" align="center" valign="top">
+      <img src="assets/desktopnames.png" width="80">
+    </td>
+    <td valign="top">
+      <strong>DesktopNames</strong> &nbsp;·&nbsp; <a href="https://github.com/R10ForTheWin/DesktopNames">Code</a><br><br>
+      Lets you name your Mac desktops the way you can on Windows. Your names show up in Mission Control in place of "Desktop 1, Desktop 2…", and the name of the desktop you're on shows in the menu bar. It reads Mission Control's layout through macOS accessibility and lays the names over the original labels, so it works without disabling any of macOS's security protections. Comes with a set of matching wallpapers.
+    </td>
+  </tr>
+  <tr><td colspan="2"><br></td></tr>
+  <tr>
+    <td width="100" align="center" valign="top">
       <img src="assets/domain-huntress.png" width="80">
     </td>
     <td valign="top">
